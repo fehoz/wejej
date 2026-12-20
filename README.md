@@ -72,7 +72,7 @@ It streams refs where the format allows, so memory stays roughly flat.
 Yes. Findings are sorted, so two runs over the same input produce identical output.
 
 **Does it change my Git repositories?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+No. It only reads its input and never writes; there is no `--fix` flag.
 
 
 ## Contributing
